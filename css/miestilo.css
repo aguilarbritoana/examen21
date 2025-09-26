@@ -1,0 +1,157 @@
+.nunito {
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400px;
+    font-style: normal;
+  }
+
+.shadows{
+    font-family: "Shadows Into Light Two", cursive;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+
+.font_header{
+    color: rgb(95, 95, 95)
+}
+
+
+#enjoy{
+    background-color: rgb(217, 217, 217);
+    padding: 50px;
+}
+
+.boton_rojo{
+    border-radius: 80px;
+}
+
+.font_cuerpo{
+    color: rgb(75, 74, 74);
+    font-size: 13px;
+}
+
+.font_italica{
+    font-style: italic;
+}
+
+.padding_plato{
+    padding-left: 90px;
+}
+
+.p_aboutus{
+    color: rgb(189, 189, 189);
+    text-align: center;
+    font-size: 17px;
+}
+
+.span_aboutus{
+    color: #ce1212; 
+    text-align: center;
+    padding-left: 10px;
+}
+
+#about{
+    background-image: url(../img/about.jpg);
+    background-image: cover;
+    padding-top: 550px;
+    padding-bottom: 100px;
+    padding-left: 10px;
+    padding-right: 10px;
+    height: 700px;
+   
+}
+
+.back_blanco{
+    background-color: white;
+}
+
+.p_strong{
+    color: rgb(49, 49, 49);
+    font-size: 20px;
+    padding-top: 20px;
+}
+
+.p_span{
+    color: #ce1212; 
+    font-size: 20px;
+    padding-bottom: 30px;
+}
+
+.iconitos{
+    color: #ce1212; 
+    font-size: 30px;
+}
+
+#footer{
+    background-color: rgb(26, 24, 24);
+    color:white;
+    padding: 40px 0;
+}
+
+.footer_white{
+    color: white;
+    font-size: 15px;
+}
+
+.footer_gris{
+    color: rgb(154, 154, 154);
+    font-size: 17px;
+
+}
+
+.footer_white2{
+    color: rgb(255, 255, 255);
+    font-size: 17px;
+
+}
+
+.iconos_footer{
+   color:white;
+   font-size: 25px;
+}
+
+
+.copyright{
+    border-top:1px solid gray;
+    margin-top:30px; padding-top:20px;
+    font-size:12px;
+    color:#aaa;
+}
+
+.p_menu{
+    color: #ce1212; 
+    font-size: 20px;
+}
+
+.t_menu{
+    color: #ce1212;
+    font-size: 40px;
+    font-style: bold;
+}
+
+.descripcion_letra{
+    color: rgb(189, 189, 189);
+    font-size: 13px;
+}
+
+.p_titulocomida{
+    color: rgb(49, 49, 49);
+    font-size: 17px
+}
+
+.precios_letra{
+    color: #ce1212; 
+    font-size: 18px;
+}
+
+.iconos_footergris{
+    color:rgb(189, 189, 189);
+    font-size: 20px;
+    margin-left: 15px;
+ }
+
+ .ourmenu_letra{
+    color: rgb(189, 189, 189);
+    font-size: 13px;
+}
